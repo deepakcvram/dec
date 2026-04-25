@@ -1,0 +1,11 @@
+Manifest-Version: 1.0
+Built-By: cvdee
+Build-Jdk: 23
+Implementation-Title: pgm1
+Implementation-Version: 0.0.1-SNAPSHOT
+Implementation-Vendor-Id: com.example
+Implementation-URL: https://projects.spring.io/spring-boot/#/spring-boot
+ -starter-parent/pgm1
+Main-Class: com.example.pgm1.App
+Created-By: Maven Integration for Eclipse
+
